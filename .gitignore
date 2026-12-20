@@ -1,0 +1,19 @@
+# Model weights and archives (hosted on Hugging Face instead)
+caption_model/
+*.zip
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Gradio / secrets
+.gradio/
+.env
+*.token
