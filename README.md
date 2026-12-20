@@ -76,7 +76,7 @@ No installation needed: https://huggingface.co/spaces/manahili/Image_Caption_Gen
 ### Run locally
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/image-caption-generator.git
+git clone https://github.com/manahili/image-caption-generator.git
 cd image-caption-generator
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -157,4 +157,4 @@ image-caption-generator/
 
 Code: **BSD 3-Clause** (see `LICENSE`). Built on [Salesforce BLIP](https://github.com/salesforce/BLIP), Hugging Face Transformers and Datasets, PyTorch and Gradio. Data: COCO Captions and Flickr8k, used for research and educational purposes under their own terms.
 
-**Author:** [Your Full Name], [University / Department]
+**Author:** [Manaheel Hashim], [Islamia University Bahawalpur, Pakistan / Department Of Artificial Intelligence]
