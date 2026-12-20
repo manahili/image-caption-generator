@@ -57,7 +57,7 @@ For research and educational use. Code is released under the **BSD 3-Clause** li
 
 ## Links
 
-- 💻 Source code: https://github.com/YOUR_GITHUB_USERNAME/image-caption-generator
+- 💻 Source code: https://github.com/manahili/image-caption-generator
 - 🤗 Model: https://huggingface.co/manahili/image-caption-blip
 
 ## Acknowledgements
